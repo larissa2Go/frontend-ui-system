@@ -10,6 +10,9 @@ function App() {
   return (
     <>
       <section id="center">
+          <div className="bg-red-500 text-white p-10 text-6xl">
+            TEST
+          </div>
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
